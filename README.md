@@ -7,5 +7,5 @@ Students can access the raw lyrics and foundational tracks via the "Forged Tunes
  This is an open-collaborator space; use these lyrics to tell the story of your own "system building" and share your creations to expand the ecosystem.
 
 ​Open Collaboration License: All lyrics and compositions in this repository are available for educational remixing, student skits, cartoons, and classroom videos. The only requirement is that the work serves the purpose of positive system building and community connection.
-
+https://suno.com/@cc892589
 # The-Pi-Productions-Protocol-Structure
