@@ -1,1 +1,11 @@
+
+​The Why:
+ This protocol provides the creative license and thematic framework for students to remix lyrics into visual media, skits, or cartoons to reinforce positive system-building habits.
+​The How: 
+Students can access the raw lyrics and foundational tracks via the "Forged Tunes" repository, with permission granted for non-commercial, classroom-based, or educational remixing.
+​The Invitation:
+ This is an open-collaborator space; use these lyrics to tell the story of your own "system building" and share your creations to expand the ecosystem.
+
+​Open Collaboration License: All lyrics and compositions in this repository are available for educational remixing, student skits, cartoons, and classroom videos. The only requirement is that the work serves the purpose of positive system building and community connection.
+
 # The-Pi-Productions-Protocol-Structure
