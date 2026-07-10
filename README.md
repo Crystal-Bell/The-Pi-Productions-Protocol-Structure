@@ -10,3 +10,6 @@ Students can access the raw lyrics and foundational tracks via the "Forged Tunes
 https://suno.com/@cc892589
 https://suno.com/playlist/8a84c7e5-0182-41cf-9180-5e3abfc2a234
 # The-Pi-Productions-Protocol-Structure
+https://github.com/Crystal-Bell/The-Pi-Productions-Protocol-Structure
+https://github.com/Crystal-Bell/-Contribution-Integration-
+https://github.com/Crystal-Bell/CONTRIBUTING.md
