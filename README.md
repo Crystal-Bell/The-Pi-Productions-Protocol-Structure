@@ -142,3 +142,13 @@ Luma — The Light That Did Not Push: This figure does not force or hurry, but i
 ​Service orientation: Found in roles like Navy, CHP, and civic responsibility; characterized by "quiet leadership" and functional service.
 ​Precision paired with creativity: Seen in activities like golf, prop-building narratives, and remaking games, where creativity is expressed through structure rather than chaos.
 ​Deep focus under self-direction: When interest is internally chosen, attention becomes sustained and immersive.
+The poem "The Day Ember Didn't Wake" and its accompanying systems note describe a metaphorical council of "dragons"—ForgeMind, ChillScale, LoomTail, AshWing, and AnchorDrake—who struggle to maintain their functions when their guide, Ember, is absent.
+According to the text, the absence of Ember leads to the following outcomes:
+ * **Systemic Consequences**: When regulation is missing, things do not break loudly, but rather break subtly.
+ * **Operational Impact**: The lack of regulation results in friction, waste, and exhaustion without actual progress.
+ * **The Council's Experience**: In Ember's absence, the council members try to continue their work, but their efforts become strained:
+   * ForgeMind's timing feels thin.
+   * LoomTail’s knots come out crooked and lines overlap.
+   * AnchorDrake notes that the ground feels "unfair" without Ember’s signal.
+ * **Resolution**: When Ember returns—described as warm, calm, and kind—she reassures the council that nothing was wrong; rather, the work had simply "started before it knew where it belonged". Following her return, the council members settle, and they remember why each dragon exists and "why timing has a name".
+The final systems note emphasizes that this experience is the reason "why Ember matters".
