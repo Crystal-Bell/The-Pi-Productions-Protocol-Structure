@@ -151,4 +151,31 @@ According to the text, the absence of Ember leads to the following outcomes:
    * LoomTail’s knots come out crooked and lines overlap.
    * AnchorDrake notes that the ground feels "unfair" without Ember’s signal.
  * **Resolution**: When Ember returns—described as warm, calm, and kind—she reassures the council that nothing was wrong; rather, the work had simply "started before it knew where it belonged". Following her return, the council members settle, and they remember why each dragon exists and "why timing has a name".
-The final systems note emphasizes that this experience is the reason "why Ember matters".
+The final systems note emphasizes that this experience is the reason "why Ember matters".​The Dragon System Overview
+​The system uses "Dragon" characters to represent different human functions, designed to help children understand their internal processes without using clinical labels or diagnosis.
+​Core Functions:
+​Mirrorwake: Self-awareness.
+​Luma: Perception.
+​Ember: Start Signal.
+​ChillScale: Regulation.
+​ForgeMind: Build.
+​AnchorDrake: Stability.
+​LoomTail: Integration.
+​AshWing: Archive.
+​Governance & Philosophy
+​Definitions: Dragons are tools and functions, not labels or identities.
+​Goal: The aim is to build lifelong resilience by teaching children to recognize and name their internal processes before judgment occurs.
+​Implementation: Adults are advised not to lecture, but rather to point to posters when specific behaviors occur and allow children to name what is missing (e.g., "Sounds like Ember didn't get a turn yet").
+​Behavioral Interpretations
+​The system provides a way to reframe common behaviors as functional "misses" rather than failures:
+​Chaos: Information moving faster than containers.
+​Humor at the Wrong Time: Pressure relief to keep the system from shutting down.
+​Silence: Processing; a request not to interrupt the download.
+​Waiting (Stalling): Timing calibration, as starting early can cause more damage than starting late.
+​Classroom Materials
+​The proposed "Laminated Classroom Kit" includes:
+​A set of 3 posters.
+​Durable half-sheet Dragon Role Cards.
+​Arrow Cards to demonstrate flow.
+​A dry-erase reflection sheet for daily use.
+​Student worksheets disguised as games, such as "Which Dragon Is Missing?", "Fix the Flow", and "Build Your Own Helper".
