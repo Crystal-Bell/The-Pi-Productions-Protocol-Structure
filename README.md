@@ -179,3 +179,14 @@ The final systems note emphasizes that this experience is the reason "why Ember 
 ​Arrow Cards to demonstrate flow.
 ​A dry-erase reflection sheet for daily use.
 ​Student worksheets disguised as games, such as "Which Dragon Is Missing?", "Fix the Flow", and "Build Your Own Helper".
+Based on your archive, the interactive game components of the system are categorized under "Student Worksheets (Disguised as Games)". These are designed to teach behavioral literacy and systems thinking to children.
+The game-based components include:
+ * **Worksheet 1: "Which Dragon Is Missing?"**: Students are given short scenarios (e.g., "We keep starting but never finishing") and must identify which "Dragon" function is missing based on that scenario.
+ * **Worksheet 2: "Fix the Flow"**: Students draw arrows between the "Dragon" characters to repair a broken system. This emphasizes that there are no "wrong" answers, as the discussion about the flow is more important than the correctness of the answer.
+ * **Worksheet 3: "Build Your Own Helper"**: This allows students to exercise creativity by inventing their own system helper, defining its name, its specific job, and when it shows up.
+Additionally, the broader system incorporates game-like physical interactions:
+ * **Arrow Cards**: These are physically moved by students or participants to demonstrate system flow, feedback, or pauses.
+ * **Dragon Role Cards**: These half-sheet, durable cards can be placed on desks or boards to help participants understand which functional roles are being utilized.
+ * **Dry-erase Reflection Sheet**: This is a tool intended to be wiped clean daily, serving as a shared language for the system rather than a standard behavior chart.
+The objective of these interactive elements is to help children learn process before judgment, which is intended to build lifelong resilience.
+
