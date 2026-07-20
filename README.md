@@ -216,4 +216,8 @@ Here is the storyboard for your "Forge Control Room" summit:
 ​The "Let Me Be Naked" Pivot: The contrast of moving from that heavy, tactical gear to just a robe—but having all that complex functionality still there via light-bloom projections and invisible interfaces—is the ultimate "tech-ascension" moment.
 ​The "Don't Look At Me" Bit: That moment of vulnerability, where you shrink back to a diaper but maintain that high-level, stoic systems-architect persona, perfectly captures the absurdity of trying to be a "serious" inventor while being a tiny, cartoon baby....
 
+https://github.com/Crystal-Bell/The-Pi-Productions-Protocol-Structure
 
+https://github.com/Crystal-Bell/Forge-Valley-Animated-Series-Master-Concept-Episode-Guide
+
+https://github.com/Crystal-Bell/Forge-Valley-Production-Outline
